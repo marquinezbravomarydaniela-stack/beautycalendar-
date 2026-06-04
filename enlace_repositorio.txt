@@ -1,0 +1,17 @@
+ENLACE DEL REPOSITORIO — GA7-220501096-AA4-EV03
+================================================
+
+Aprendiz : Daniela Marquinez
+Evidencia: GA7-220501096-AA4-EV03
+Proyecto : Beauty Calendar — React JS
+
+Repositorio GitHub:
+https://github.com/marquinezbravomarydaniela-stack/beautycalendar-react
+
+Tecnologías:
+- React JS (create-react-app)
+- Context API para estado global
+- CSS modular por componente
+- Hooks: useState, useContext
+
+

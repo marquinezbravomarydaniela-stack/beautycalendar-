@@ -1,0 +1,83 @@
+/* ================================
+   Menu.css — Estilos del menú principal
+   ================================ */
+
+.menu-wrap {
+  background: var(--rosa-fondo);
+  border-radius: 48px;
+  min-height: 720px;
+  padding: 48px 32px 40px;
+  box-shadow: 0 0 0 10px #e0a0b8, 0 24px 64px rgba(194,24,91,0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  animation: aparecer 0.35s ease both;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Logo BC grande */
+.bc-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 4.5rem;
+  font-weight: 300;
+  color: var(--guardar);
+  line-height: 1;
+  letter-spacing: 4px;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+/* Mensaje de bienvenida */
+.bc-bienvenida {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.15rem;
+  color: var(--texto-med);
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.bc-bienvenida span {
+  color: var(--rosa-deep);
+  font-weight: 600;
+}
+
+/* Navegación */
+.menu-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+/* Botones del menú */
+.btn-menu {
+  width: 100%;
+  padding: 15px;
+  background: var(--menu-btn);
+  color: var(--blanco);
+  border: none;
+  border-radius: var(--radio);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  box-shadow: 0 4px 14px rgba(186,104,200,0.3);
+}
+
+.btn-menu:hover { background: var(--menu-btn-hov); transform: translateY(-1px); }
+.btn-menu:active { transform: translateY(0); }
+
+/* Botón cerrar sesión */
+.btn-cerrar {
+  background: var(--cerrar);
+  box-shadow: 0 4px 14px rgba(171,71,188,0.3);
+}
+
+.btn-cerrar:hover { background: #9c27b0; }

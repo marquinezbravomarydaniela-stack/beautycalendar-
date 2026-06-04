@@ -1,0 +1,49 @@
+/* ================================
+   BEAUTY CALENDAR — index.css
+   Estilos globales de la aplicación
+   ================================ */
+
+/* Importar fuentes de Google */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&family=Dancing+Script:wght@600&display=swap');
+
+/* Variables globales de color */
+:root {
+  --rosa-fondo:   #fce4ec;
+  --rosa-deep:    #c2185b;
+  --rosa-suave:   #f8bbd0;
+  --rosa-blob:    #f48fb1;
+  --menu-btn:     #ce93d8;
+  --menu-btn-hov: #ba68c8;
+  --cerrar:       #ab47bc;
+  --guardar:      #880e4f;
+  --texto-osc:    #4a1942;
+  --texto-med:    #7b3f6e;
+  --texto-cl:     #b07ea8;
+  --blanco:       #ffffff;
+  --crema:        #fdf0f4;
+  --radio:        30px;
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--rosa-fondo);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+/* Contenedor principal de la app */
+#root {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}

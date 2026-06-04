@@ -1,0 +1,314 @@
+/* ================================
+   Inner.css — Estilos de pantallas interiores
+   (Agendar, Ver Citas, Perfil)
+   ================================ */
+
+/* Contenedor principal de pantallas interiores */
+.inner-wrap {
+  background: var(--rosa-fondo);
+  border-radius: 48px;
+  min-height: 720px;
+  padding: 40px 28px;
+  box-shadow: 0 0 0 10px #e0a0b8, 0 24px 64px rgba(194,24,91,0.18);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  animation: aparecer 0.35s ease both;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Título de la pantalla */
+.inner-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem;
+  font-weight: 400;
+  color: var(--texto-osc);
+  text-align: center;
+  margin: 10px 0 20px;
+}
+
+/* ---- Formulario ---- */
+.form-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.campo-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.campo-inner label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--texto-med);
+  letter-spacing: 0.3px;
+  padding-left: 4px;
+  text-transform: uppercase;
+}
+
+.campo-inner input,
+.campo-inner select {
+  width: 100%;
+  padding: 12px 18px;
+  background: var(--blanco);
+  border: none;
+  border-radius: var(--radio);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  color: var(--texto-osc);
+  outline: none;
+  box-shadow: 0 2px 10px rgba(194,24,91,0.07);
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.campo-inner input:focus,
+.campo-inner select:focus {
+  box-shadow: 0 0 0 2px var(--rosa-suave);
+}
+
+/* Botón guardar */
+.btn-guardar {
+  width: 100%;
+  padding: 14px;
+  background: var(--guardar);
+  color: var(--blanco);
+  border: none;
+  border-radius: var(--radio);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  box-shadow: 0 4px 18px rgba(136,14,79,0.25);
+  margin-top: 6px;
+}
+
+.btn-guardar:hover { background: #6a0036; transform: translateY(-1px); }
+.btn-guardar:active { transform: translateY(0); }
+
+/* ---- Lista de citas ---- */
+.lista-citas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.citas-vacio {
+  text-align: center;
+  padding: 50px 20px;
+  color: var(--texto-cl);
+}
+
+.citas-vacio span {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 10px;
+  opacity: 0.5;
+}
+
+/* Tarjeta de cita */
+.cita-card {
+  background: var(--blanco);
+  border-radius: 18px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 12px rgba(194,24,91,0.09);
+  animation: entrar 0.3s ease both;
+}
+
+@keyframes entrar {
+  from { opacity: 0; transform: translateX(-10px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.cita-icono {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--rosa-fondo);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.cita-info { flex: 1; }
+
+.cita-servicio {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--texto-osc);
+}
+
+.cita-detalle {
+  font-size: 0.75rem;
+  color: var(--texto-cl);
+  margin-top: 2px;
+}
+
+.btn-cancelar-cita {
+  padding: 6px 12px;
+  background: var(--rosa-suave);
+  border: none;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  color: var(--rosa-deep);
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.btn-cancelar-cita:hover { background: #f48fb1; color: white; }
+
+/* ---- Modal ---- */
+.modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(74,25,66,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 48px;
+  z-index: 50;
+  backdrop-filter: blur(2px);
+}
+
+.modal-box {
+  background: var(--blanco);
+  border-radius: 24px;
+  padding: 28px 24px;
+  margin: 24px;
+  text-align: center;
+  box-shadow: 0 16px 48px rgba(136,14,79,0.2);
+}
+
+.modal-box p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  color: var(--texto-osc);
+  margin-bottom: 20px;
+}
+
+.modal-btns { display: flex; gap: 10px; }
+
+.btn-confirmar {
+  flex: 1;
+  padding: 11px;
+  background: var(--guardar);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-confirmar:hover { background: #6a0036; }
+
+.btn-no {
+  flex: 1;
+  padding: 11px;
+  background: transparent;
+  color: var(--texto-med);
+  border: 1.5px solid var(--rosa-suave);
+  border-radius: 20px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.btn-no:hover { background: var(--rosa-fondo); }
+
+/* ---- Perfil ---- */
+.perfil-avatar {
+  display: flex;
+  justify-content: center;
+  margin: 8px 0 24px;
+}
+
+.avatar-circulo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--rosa-blob), var(--cerrar));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 24px rgba(194,24,91,0.25);
+}
+
+.avatar-circulo span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  color: white;
+}
+
+.perfil-datos {
+  background: var(--blanco);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(194,24,91,0.08);
+}
+
+.perfil-fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--rosa-fondo);
+}
+
+.perfil-fila:last-child { border-bottom: none; }
+
+.perfil-label {
+  font-size: 0.78rem;
+  color: var(--texto-cl);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.perfil-valor {
+  font-size: 0.9rem;
+  color: var(--texto-osc);
+  max-width: 55%;
+  text-align: right;
+  word-break: break-all;
+}
+
+/* Mensajes */
+.msg-error {
+  background: #fce4ec;
+  color: #c62828;
+  border-left: 3px solid #e57373;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.msg-exito {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border-left: 3px solid #81c784;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 500;
+}

@@ -1,0 +1,47 @@
+/* ================================
+   Header.css — Estilos del encabezado
+   ================================ */
+
+.inner-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+/* Botón de regreso */
+.btn-back {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid var(--rosa-suave);
+  background: var(--blanco);
+  color: var(--texto-med);
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.btn-back:hover { background: var(--rosa-suave); }
+
+/* Logo BC pequeño */
+.bc-logo-small {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem;
+  font-weight: 300;
+  color: var(--guardar);
+  letter-spacing: 2px;
+}
+
+/* Título */
+.inner-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem;
+  font-weight: 400;
+  color: var(--texto-osc);
+  text-align: center;
+  margin: 10px 0 20px;
+}
